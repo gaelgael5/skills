@@ -1,0 +1,116 @@
+{
+  "partagees": [],
+  "profils": {
+    "assistant-bureau": {
+      "defaut": false,
+      "externes": [],
+      "label": "Assistant de bureau",
+      "maison": []
+    },
+    "epic-ticket-dev": {
+      "defaut": false,
+      "externes": [],
+      "label": "Développement d'epics et de tickets",
+      "maison": [
+        "skills/fr-FR/backlog-workflow/SKILL.md",
+        "skills/en-US/redaction-tickets/SKILL.md",
+        "skills/fr-FR/rag-search/SKILL.md",
+        "skills/fr-FR/self-improvement/SKILL.md",
+        "skills/fr-FR/agent-chat/SKILL.md",
+        "skills/fr-FR/tests/SKILL.md",
+        "skills/fr-FR/static-analysis/SKILL.md",
+        "skills/fr-FR/code-comments/SKILL.md",
+        "skills/fr-FR/design-patterns/SKILL.md",
+        "skills/fr-FR/python/SKILL.md",
+        "skills/fr-FR/typescript-frontend/SKILL.md",
+        "skills/fr-FR/postgresql/SKILL.md",
+        "skills/fr-FR/interface-contracts/SKILL.md",
+        "skills/fr-FR/observability-logs/SKILL.md",
+        "skills/fr-FR/secrets/SKILL.md",
+        "skills/fr-FR/oidc-authentication/SKILL.md",
+        "skills/fr-FR/test-machine-deployment/SKILL.md",
+        "skills/fr-FR/portal-exposed-service/SKILL.md",
+        "skills/fr-FR/cadrage-projet/SKILL.md"
+      ]
+    },
+    "full": {
+      "defaut": true,
+      "externes": [],
+      "label": "Full",
+      "maison": [
+        "skills/fr-FR/agent-chat/SKILL.md",
+        "skills/fr-FR/backlog-workflow/SKILL.md",
+        "skills/fr-FR/cadrage-projet/SKILL.md",
+        "skills/fr-FR/code-comments/SKILL.md",
+        "skills/fr-FR/design-patterns/SKILL.md",
+        "skills/fr-FR/instructions-file-generation/SKILL.md",
+        "skills/fr-FR/interface-contracts/SKILL.md",
+        "skills/fr-FR/python/SKILL.md",
+        "skills/fr-FR/postgresql/SKILL.md",
+        "skills/fr-FR/rag-search/SKILL.md",
+        "skills/fr-FR/portal-exposed-service/SKILL.md",
+        "skills/en-US/redaction-tickets/SKILL.md",
+        "skills/fr-FR/secrets/SKILL.md",
+        "skills/fr-FR/self-improvement/SKILL.md",
+        "skills/fr-FR/static-analysis/SKILL.md",
+        "skills/fr-FR/test-machine-deployment/SKILL.md",
+        "skills/fr-FR/oidc-authentication/SKILL.md",
+        "skills/en-US/outillage-agflow/SKILL.md",
+        "skills/fr-FR/tests/SKILL.md",
+        "skills/fr-FR/observability-logs/SKILL.md",
+        "skills/fr-FR/typescript-frontend/SKILL.md",
+        "skills/fr-FR/komodo-delivery/SKILL.md",
+        "skills/fr-FR/docflow-deployment/SKILL.md",
+        "skills/fr-FR/docflow-logs-query/SKILL.md",
+        "skills/fr-FR/harpocrate-backend/SKILL.md",
+        "skills/fr-FR/harpocrate-deployment/SKILL.md",
+        "skills/fr-FR/harpocrate-contracts/SKILL.md",
+        "skills/fr-FR/harpocrate-frontend/SKILL.md",
+        "skills/fr-FR/compte-rendu/SKILL.md"
+      ]
+    },
+    "skills-admin": {
+      "defaut": false,
+      "externes": [],
+      "label": "Skills de l'administrateur",
+      "maison": []
+    },
+    "starting": {
+      "defaut": false,
+      "externes": [],
+      "label": "Starting",
+      "maison": [
+        "skills/fr-FR/agent-chat/SKILL.md",
+        "skills/fr-FR/backlog-workflow/SKILL.md",
+        "skills/fr-FR/cadrage-projet/SKILL.md",
+        "skills/fr-FR/code-comments/SKILL.md",
+        "skills/fr-FR/design-patterns/SKILL.md",
+        "skills/fr-FR/instructions-file-generation/SKILL.md",
+        "skills/fr-FR/portal-exposed-service/SKILL.md",
+        "skills/fr-FR/postgresql/SKILL.md",
+        "skills/fr-FR/python/SKILL.md",
+        "skills/fr-FR/rag-search/SKILL.md",
+        "skills/fr-FR/oidc-authentication/SKILL.md",
+        "skills/fr-FR/observability-logs/SKILL.md",
+        "skills/fr-FR/interface-contracts/SKILL.md",
+        "skills/fr-FR/secrets/SKILL.md",
+        "skills/fr-FR/self-improvement/SKILL.md",
+        "skills/fr-FR/static-analysis/SKILL.md",
+        "skills/fr-FR/test-machine-deployment/SKILL.md",
+        "skills/fr-FR/tests/SKILL.md",
+        "skills/fr-FR/typescript-frontend/SKILL.md",
+        "skills/fr-FR/komodo-delivery/SKILL.md"
+      ]
+    },
+    "test": {
+      "defaut": false,
+      "externes": [],
+      "label": "Test",
+      "maison": [
+        "skills/fr-FR/tests/SKILL.md",
+        "skills/fr-FR/test-machine-deployment/SKILL.md"
+      ]
+    }
+  },
+  "version": 1
+}
